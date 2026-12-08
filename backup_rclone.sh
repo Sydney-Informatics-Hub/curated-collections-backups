@@ -26,6 +26,4 @@ rclone copyto "$DB_DUMP" "$REMOTE/db/db-${DATENOW}.tar.gz" \
        --log-file "$LOG" \
        --log-level INFO
 
-rclone delete "$REMOTE/archive" --min-age 90d --log-file "$LOG"
-rclone rmdirs "$REMOTE/archive" --leave-root --log-file "$LOG"
 rclone delete "$REMOTE/db" --min-age 90d --log-file "$LOG"

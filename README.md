@@ -19,5 +19,6 @@ keep multiple copies of the databases because they're relatively lightweight.
 Object versioning is turned on for $CONTAINER, which means that when an object is
 modified or deleted, previous versions are saved in a second Swift container.
 
+## Setup and authentication
 
 

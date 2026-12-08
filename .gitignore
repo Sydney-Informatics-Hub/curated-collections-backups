@@ -1,1 +1,5 @@
 .secrets/
+log/
+db/
+sql/
+omeka-rclone.lock
